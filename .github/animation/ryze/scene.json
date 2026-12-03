@@ -1,0 +1,49 @@
+{
+  "id": "L03",
+  "title": "Paid media weekly reporting",
+  "prompt": "Build the weekly spend report.",
+  "left_title": "Local CSV workflow",
+  "right_title": "Claude Code shortcut",
+  "left_steps": [
+    "Export Google, Meta and LinkedIn CSVs",
+    "Set field map and reporting week",
+    "Run the reporting command"
+  ],
+  "right_steps": [
+    "Open Claude Code in this project",
+    "Run /paid-media-report"
+  ],
+  "left_note": "Three platform files and a supplied FX map.",
+  "right_note": "The project skill runs the same CLI on the files.",
+  "right_kind": "verified",
+  "result_title": "Weekly spend rose 14.4%",
+  "rows": [
+    [
+      "Current spend",
+      "USD 2,897.05"
+    ],
+    [
+      "Previous spend",
+      "USD 2,533.20"
+    ],
+    [
+      "LinkedIn ROAS",
+      "Unavailable"
+    ]
+  ],
+  "evidence": "README.md; examples/weekly-report.md; .claude/skills/paid-media-report/SKILL.md",
+  "icon": "logo-sq.png",
+  "result_caption": "Weekly report · sample data",
+  "left_action": "files",
+  "files": [
+    "report.json"
+  ],
+  "left_origin": "Local week and CSV map",
+  "left_target": "Report config",
+  "left_button": "Run weekly report",
+  "right_actor": "Claude Code",
+  "right_state": "Reporting skill installed",
+  "right_button": "Run /paid-media-report",
+  "right_progress": "Reading the listed platform CSVs",
+  "right_done": "Weekly report and quality file ready"
+}

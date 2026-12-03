@@ -1,0 +1,75 @@
+{
+  "reporting_currency": "USD",
+  "fx_rates": "fx-rates.csv",
+  "sources": [
+    {
+      "platform": "Google Ads",
+      "path": "google-ads.csv",
+      "columns": {
+        "date": "Date",
+        "account_id": "Account ID",
+        "campaign_id": "Campaign ID",
+        "campaign_name": "Campaign",
+        "impressions": "Impressions",
+        "clicks": "Clicks",
+        "spend": "Cost",
+        "conversions": "Conversions",
+        "conversion_value": "Conv. value"
+      },
+      "constants": {
+        "currency": "USD",
+        "conversion_event": "Purchase",
+        "click_window_days": "30",
+        "view_window_days": "0",
+        "attribution_model": "Data-driven",
+        "conversion_date_basis": "interaction"
+      }
+    },
+    {
+      "platform": "Meta Ads",
+      "path": "meta-ads.csv",
+      "columns": {
+        "date": "Day",
+        "account_id": "Ad account ID",
+        "campaign_id": "Campaign ID",
+        "campaign_name": "Campaign name",
+        "impressions": "Impressions",
+        "clicks": "Link clicks",
+        "spend": "Amount spent (EUR)",
+        "conversions": "Website purchases",
+        "conversion_value": "Website purchases conversion value",
+        "click_window_days": "Click window (days)",
+        "view_window_days": "View window (days)"
+      },
+      "constants": {
+        "currency": "EUR",
+        "conversion_event": "Purchase",
+        "attribution_model": "Standard",
+        "conversion_date_basis": "interaction"
+      }
+    },
+    {
+      "platform": "LinkedIn Ads",
+      "path": "linkedin-ads.csv",
+      "columns": {
+        "date": "Start Date",
+        "account_id": "Account ID",
+        "campaign_id": "Campaign ID",
+        "campaign_name": "Campaign Name",
+        "impressions": "Impressions",
+        "clicks": "Clicks",
+        "spend": "Total Spent",
+        "conversions": "Lead Form Leads"
+      },
+      "constants": {
+        "currency": "USD",
+        "conversion_event": "Lead Form Submit",
+        "click_window_days": "30",
+        "view_window_days": "7",
+        "attribution_model": "LinkedIn platform reporting",
+        "conversion_date_basis": "conversion",
+        "conversion_value": ""
+      }
+    }
+  ]
+}

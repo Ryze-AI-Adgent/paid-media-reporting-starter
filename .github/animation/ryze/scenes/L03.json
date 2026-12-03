@@ -1,0 +1,58 @@
+{
+  "id": "L03",
+  "title": "Paid media weekly reporting",
+  "prompt": "Build the weekly spend report.",
+  "left_title": "Local CSV workflow",
+  "right_title": "Ryze AI + local workflow",
+  "left_steps": [
+    "Retrieve google-ads.csv",
+    "Retrieve meta-ads.csv",
+    "Retrieve linkedin-ads.csv"
+  ],
+  "right_steps": [
+    "Open Claude Code in this project",
+    "Run /paid-media-report"
+  ],
+  "left_note": "Three platform files and a supplied FX map.",
+  "right_note": "The project skill runs the same CLI on the files.",
+  "right_kind": "related",
+  "result_title": "Weekly spend rose 14.4%",
+  "rows": [
+    [
+      "Current spend",
+      "USD 2,897.05"
+    ],
+    [
+      "Previous spend",
+      "USD 2,533.20"
+    ],
+    [
+      "LinkedIn ROAS",
+      "Unavailable"
+    ]
+  ],
+  "evidence": "README.md; examples/weekly-report.md; .claude/skills/paid-media-report/SKILL.md",
+  "icon": "logo-sq.png",
+  "result_caption": "Weekly report · sample data",
+  "left_action": "files",
+  "files": [
+    "google-ads.csv",
+    "meta-ads.csv",
+    "linkedin-ads.csv"
+  ],
+  "left_origin": "Local week and CSV map",
+  "left_target": "Report config",
+  "left_button": "Run weekly report",
+  "right_actor": "Ryze AI",
+  "right_state": "Connected in sample",
+  "right_button": "Run /paid-media-report",
+  "right_progress": "Use live results alongside the multi-channel CSV report",
+  "right_done": "Use live results alongside the multi-channel CSV report",
+  "left_transfer_mode": "exports",
+  "right_platform": "Google Ads + Meta Ads",
+  "right_workflow": "related",
+  "right_prompt": "Review connected campaign spend for the same week",
+  "right_connect_button": "Connect source",
+  "right_result_title": "Local result: Weekly spend rose 14.4%",
+  "right_result_context": "Local tool output"
+}

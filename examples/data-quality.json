@@ -1,0 +1,33 @@
+{
+  "week_start": "2026-11-09",
+  "prior_week_start": "2026-11-02",
+  "reporting_currency": "USD",
+  "input_rows": 71,
+  "duplicate_rows": 1,
+  "report_rows": 70,
+  "missing_value_rows": 14,
+  "source_currencies": [
+    "EUR",
+    "USD"
+  ],
+  "coverage": [
+    {
+      "platform": "Google Ads",
+      "account_id": "0010",
+      "missing_current_days": [],
+      "missing_prior_days": []
+    },
+    {
+      "platform": "LinkedIn Ads",
+      "account_id": "0030",
+      "missing_current_days": [],
+      "missing_prior_days": []
+    },
+    {
+      "platform": "Meta Ads",
+      "account_id": "0020",
+      "missing_current_days": [],
+      "missing_prior_days": []
+    }
+  ]
+}

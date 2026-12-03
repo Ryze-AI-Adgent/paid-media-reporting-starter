@@ -1,0 +1,27 @@
+{
+  "title": "Build a weekly paid-media report",
+  "mode": "Local SQLite / Google Ads, Meta Ads and LinkedIn Ads fixture CSVs",
+  "command": "python -B -m paid_media_reporting --output demo-report",
+  "result": [
+    [
+      "green",
+      "Report generated: weekly-report.md and three supporting files"
+    ],
+    [
+      "text",
+      "Spend USD 2,897.05  |  Prior week USD 2,533.20  |  +14.4%"
+    ],
+    [
+      "text",
+      "Impressions 138,810  |  Clicks 3,899"
+    ],
+    [
+      "muted",
+      "The output keeps platform attribution windows separate."
+    ]
+  ],
+  "exit_code": 0,
+  "footer": "Selected fields from the actual weekly report. Illustrative output folder.",
+  "alt": "A weekly report generated from fictional CSVs shows USD 2,897.05 spend and a 14.4 percent change.",
+  "capture_source_commit": "62e8cbfaef473568c2d59dccc24c7554f50a8888"
+}

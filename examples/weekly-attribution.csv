@@ -1,0 +1,19 @@
+reporting_currency,week_start,scope,platform,account_id,campaign_id,campaign_name,conversion_event,click_window_days,view_window_days,attribution_model,conversion_date_basis,spend,conversions,conversion_value,cpa,roas
+USD,2026-11-09,platform,Google Ads,,,,Purchase,30,0,Data-driven,interaction,1295.0,51.5,5642.0,25.145631067961165,4.356756756756757
+USD,2026-11-09,platform,LinkedIn Ads,,,,Lead Form Submit,30,7,LinkedIn platform reporting,conversion,441.0,11.0,,40.09090909090909,
+USD,2026-11-09,platform,Meta Ads,,,,Purchase,1,0,Standard,interaction,297.899,17.0,2055.641,17.523470588235295,6.900462908569683
+USD,2026-11-09,platform,Meta Ads,,,,Purchase,7,1,Standard,interaction,863.149,41.0,5264.021,21.05241463414634,6.098623760208261
+USD,2026-11-09,campaign,Google Ads,0010,0001,Brand Search,Purchase,30,0,Data-driven,interaction,497.0,34.5,3899.0,14.405797101449275,7.845070422535211
+USD,2026-11-09,campaign,Google Ads,0010,0002,Nonbrand Search,Purchase,30,0,Data-driven,interaction,798.0,17.0,1743.0,46.94117647058823,2.1842105263157894
+USD,2026-11-09,campaign,LinkedIn Ads,0030,0021,Lead Gen,Lead Form Submit,30,7,LinkedIn platform reporting,conversion,441.0,11.0,,40.09090909090909,
+USD,2026-11-09,campaign,Meta Ads,0020,0001,Prospecting,Purchase,7,1,Standard,interaction,863.149,41.0,5264.021,21.05241463414634,6.098623760208261
+USD,2026-11-09,campaign,Meta Ads,0020,0002,Retargeting,Purchase,1,0,Standard,interaction,297.899,17.0,2055.641,17.523470588235295,6.900462908569683
+USD,2026-11-02,platform,Google Ads,,,,Purchase,30,0,Data-driven,interaction,1113.0,44.5,5138.0,25.01123595505618,4.616352201257862
+USD,2026-11-02,platform,LinkedIn Ads,,,,Lead Form Submit,30,7,LinkedIn platform reporting,conversion,406.0,4.0,,101.5,
+USD,2026-11-02,platform,Meta Ads,,,,Purchase,1,0,Standard,interaction,264.901,17.0,1961.141,15.582411764705883,7.403297835795259
+USD,2026-11-02,platform,Meta Ads,,,,Purchase,7,1,Standard,interaction,749.301,34.0,4496.926,22.03826470588235,6.001494726418355
+USD,2026-11-02,campaign,Google Ads,0010,0001,Brand Search,Purchase,30,0,Data-driven,interaction,406.0,27.5,3269.0,14.763636363636364,8.051724137931034
+USD,2026-11-02,campaign,Google Ads,0010,0002,Nonbrand Search,Purchase,30,0,Data-driven,interaction,707.0,17.0,1869.0,41.588235294117645,2.6435643564356437
+USD,2026-11-02,campaign,LinkedIn Ads,0030,0021,Lead Gen,Lead Form Submit,30,7,LinkedIn platform reporting,conversion,406.0,4.0,,101.5,
+USD,2026-11-02,campaign,Meta Ads,0020,0001,Prospecting,Purchase,7,1,Standard,interaction,749.301,34.0,4496.926,22.03826470588235,6.001494726418355
+USD,2026-11-02,campaign,Meta Ads,0020,0002,Retargeting,Purchase,1,0,Standard,interaction,264.901,17.0,1961.141,15.582411764705883,7.403297835795259
